@@ -1,0 +1,8 @@
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+twilio==9.8.0
+python-dotenv==1.1.1
+requests==2.32.5
+openpyxl==3.1.5
+langgraph==0.6.7
+langchain-core==0.3.76

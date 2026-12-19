@@ -1,0 +1,44 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime artifacts
+recordings/
+reports/
+audio/
+*.wav
+*.xlsx
+.RData
+.Rhistory
+
+# Local model binaries
+models/
+*.onnx
+*.onnx.json
+
+# Personal or unrelated local files
+Resume*.docx
+.resume_docx/
+test.png
+
+# Data exports and scratch inputs
+pending_drilling_permit/
+rrc_drilling_permits_details.py
